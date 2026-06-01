@@ -1,0 +1,16 @@
+# CodeVault-CLI Dependencies
+# 轻量级智能代码片段管理引擎依赖
+
+# 核心依赖 (必需)
+# Python 3.8+
+
+# 可选依赖 - 代码高亮
+pygments>=2.15.0
+
+# 可选依赖 - 剪贴板支持
+pyperclip>=1.8.2
+
+# 开发依赖
+# pytest>=7.0.0
+# black>=23.0.0
+# flake8>=6.0.0
